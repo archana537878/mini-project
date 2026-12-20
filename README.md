@@ -72,6 +72,12 @@ The source contains repeated game titles across platforms, so `games` represents
 - Answers include the SQL, returned rows, and explanations of `SELECT`, `JOIN`, `GROUP BY`, `SUM`, `AVG`, sorting, and limits where applicable.
 - If MySQL or the dataset is unavailable, the interface reports that state rather than showing substitute analytics.
 
+## GitHub Pages
+
+Run `npm run publish:pages` to build the React frontend for the project URL and copy its static files into the repository root, which is served by GitHub Pages. Commit and push the generated root `index.html` and `assets/` along with the source files. The website URL is `https://archana537878.github.io/mini-project/`.
+
+GitHub Pages cannot run the Express API or MySQL, so public natural-language answers and dashboard data require a separately hosted API and database. Set `VITE_API_BASE` to the public API URL when building the frontend, and configure the backend's `CLIENT_ORIGIN` to the Pages URL. Keep database credentials and the LLM API key on the server.
+
 Run backend tests and build the frontend:
 
 ```sh

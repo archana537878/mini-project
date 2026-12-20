@@ -11,6 +11,7 @@
   "scripts": {
     "dev": "concurrently -k -n API,WEB \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
     "build": "npm run build --workspace client",
+    "publish:pages": "node scripts/publish-pages.js",
     "start": "npm run start --workspace server"
   },
   "devDependencies": {
